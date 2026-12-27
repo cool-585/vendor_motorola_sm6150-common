@@ -200,7 +200,6 @@ PRODUCT_PACKAGES += \
     libStDrvInt \
     libVkLayer_q3dtools \
     libacdb-fts \
-    libacdbloader \
     libacdbrtac \
     libadiertac \
     libadreno_app_profiles \
